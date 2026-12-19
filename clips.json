@@ -7,9 +7,78 @@
     "rawUrl": "https://raw.githubusercontent.com/jovaavicenna3/dis-id/main/",
     "githubUrl": "https://github.com/jovaavicenna3/dis-id"
   },
-  "generatedAt": "2026-12-19T08:49:42Z",
-  "count": 6,
+  "generatedAt": "2026-12-19T10:53:12Z",
+  "count": 7,
   "clips": [
+    {
+      "id": "Aladdin (1992)",
+      "folder": "Aladdin (1992)",
+      "title": "Aladdin (1992)",
+      "description": "",
+      "tags": [],
+      "repo": "jovaavicenna3/dis-id-data-7",
+      "branch": "main",
+      "src": "Aladdin (1992)/master.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/jovaavicenna3/dis-id-data-7/main/Aladdin%20%281992%29/master.m3u8",
+      "thumbnail": "Aladdin (1992)/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/jovaavicenna3/dis-id-data-7/main/Aladdin%20%281992%29/thumb.jpg",
+      "duration": 5437.89,
+      "durationLabel": "1:30:38",
+      "segments": 1360,
+      "fileCount": 2051,
+      "sizeMB": 4055.17,
+      "createdAt": "2026-12-19T10:28:25Z",
+      "imdbId": "tt0103639",
+      "audioTracks": [
+        {
+          "id": "audio_id",
+          "lang": "id",
+          "label": "Indonesia",
+          "default": true,
+          "uri": "audio_id/index.m3u8"
+        },
+        {
+          "id": "audio_en",
+          "lang": "en",
+          "label": "English",
+          "default": false,
+          "uri": "audio_en/index.m3u8"
+        },
+        {
+          "id": "audio_ar",
+          "lang": "ar",
+          "label": "Arabic",
+          "default": false,
+          "uri": "audio_ar/index.m3u8"
+        }
+      ],
+      "subtitles": [
+        {
+          "id": "indonesia",
+          "lang": "id",
+          "label": "Indonesia",
+          "src": "Aladdin (1992)/subs/indonesia.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/jovaavicenna3/dis-id-data-7/main/Aladdin%20%281992%29/subs/indonesia.vtt",
+          "default": true
+        },
+        {
+          "id": "english_cc",
+          "lang": "en",
+          "label": "English (CC)",
+          "src": "Aladdin (1992)/subs/english_cc.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/jovaavicenna3/dis-id-data-7/main/Aladdin%20%281992%29/subs/english_cc.vtt",
+          "default": false
+        },
+        {
+          "id": "arabic",
+          "lang": "ar",
+          "label": "Arabic",
+          "src": "Aladdin (1992)/subs/arabic.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/jovaavicenna3/dis-id-data-7/main/Aladdin%20%281992%29/subs/arabic.vtt",
+          "default": false
+        }
+      ]
+    },
     {
       "id": "Coco",
       "folder": "Coco",
