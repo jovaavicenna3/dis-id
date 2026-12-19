@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/jovaavicenna3/dis-id/main/",
     "githubUrl": "https://github.com/jovaavicenna3/dis-id"
   },
-  "generatedAt": "2026-12-19T07:29:41Z",
-  "count": 3,
+  "generatedAt": "2026-12-19T08:01:46Z",
+  "count": 4,
   "clips": [
     {
       "id": "Coco",
@@ -159,6 +159,75 @@
           "label": "Arabic",
           "src": "Frozen/subs/arabic.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/jovaavicenna3/dis-id-data-1/main/Frozen/subs/arabic.vtt",
+          "default": false
+        }
+      ]
+    },
+    {
+      "id": "Monsters University",
+      "folder": "Monsters University",
+      "title": "Monsters University",
+      "description": "",
+      "tags": [],
+      "repo": "jovaavicenna3/dis-id-data-4",
+      "branch": "main",
+      "src": "Monsters University/master.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/jovaavicenna3/dis-id-data-4/main/Monsters%20University/master.m3u8",
+      "thumbnail": "Monsters University/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/jovaavicenna3/dis-id-data-4/main/Monsters%20University/thumb.jpg",
+      "duration": 6226.97,
+      "durationLabel": "1:43:47",
+      "segments": 1557,
+      "fileCount": 2347,
+      "sizeMB": 4888.8,
+      "createdAt": "2026-12-19T07:42:43Z",
+      "imdbId": "tt1453405",
+      "audioTracks": [
+        {
+          "id": "audio_id",
+          "lang": "id",
+          "label": "Indonesia",
+          "default": true,
+          "uri": "audio_id/index.m3u8"
+        },
+        {
+          "id": "audio_en",
+          "lang": "en",
+          "label": "English",
+          "default": false,
+          "uri": "audio_en/index.m3u8"
+        },
+        {
+          "id": "audio_ar",
+          "lang": "ar",
+          "label": "Arabic",
+          "default": false,
+          "uri": "audio_ar/index.m3u8"
+        }
+      ],
+      "subtitles": [
+        {
+          "id": "indonesia",
+          "lang": "id",
+          "label": "Indonesia",
+          "src": "Monsters University/subs/indonesia.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/jovaavicenna3/dis-id-data-4/main/Monsters%20University/subs/indonesia.vtt",
+          "default": true
+        },
+        {
+          "id": "english_cc",
+          "lang": "en",
+          "label": "English (CC)",
+          "src": "Monsters University/subs/english_cc.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/jovaavicenna3/dis-id-data-4/main/Monsters%20University/subs/english_cc.vtt",
+          "default": false
+        },
+        {
+          "id": "arabic",
+          "lang": "ar",
+          "label": "Arabic",
+          "src": "Monsters University/subs/arabic.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/jovaavicenna3/dis-id-data-4/main/Monsters%20University/subs/arabic.vtt",
           "default": false
         }
       ]
