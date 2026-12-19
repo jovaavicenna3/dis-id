@@ -558,10 +558,57 @@
     return fsEl === videoEl;
   }
 
+  const RTL_LANGS = new Set(["ar", "ara", "he", "heb", "iw", "fa", "fas", "per", "ur", "urd", "ps", "sd", "yi"]);
+  const RTL_CHAR_RE = /[\u0590-\u05FF\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\uFB50-\uFDFF\uFE70-\uFEFF]/;
+
+  const VTT_NAMED_ENTITIES = {
+    amp: "&",
+    lt: "<",
+    gt: ">",
+    quot: '"',
+    apos: "'",
+    nbsp: "\u00A0",
+    lrm: "\u200E",
+    rlm: "\u200F",
+    ndash: "\u2013",
+    mdash: "\u2014",
+    hellip: "\u2026",
+  };
+
+  function decodeWebVttEntities(text) {
+    return String(text || "").replace(/&(#x[0-9a-fA-F]+|#\d+|[a-zA-Z]+);/g, (full, code) => {
+      if (code[0] === "#") {
+        const num = code[1] === "x" || code[1] === "X"
+          ? parseInt(code.slice(2), 16)
+          : parseInt(code.slice(1), 10);
+        if (Number.isFinite(num) && num > 0 && num <= 0x10FFFF) {
+          try {
+            return String.fromCodePoint(num);
+          } catch {
+            return full;
+          }
+        }
+        return full;
+      }
+      const key = code.toLowerCase();
+      return Object.prototype.hasOwnProperty.call(VTT_NAMED_ENTITIES, key)
+        ? VTT_NAMED_ENTITIES[key]
+        : full;
+    });
+  }
+
+  function isRtlSubtitle(subMeta, cueText) {
+    const lang = String((subMeta && subMeta.lang) || "").toLowerCase();
+    if (RTL_LANGS.has(lang)) return true;
+    return RTL_CHAR_RE.test(String(cueText || ""));
+  }
+
   function appendSanitizedCueContent(container, rawText) {
+    // Bersihkan tag WebVTT non-standar (<c.color>, <v Speaker>, <lang ...>) & decode entitas (&rlm;, &lrm;, &amp;, dll.)
+    const cleaned = String(rawText || "").replace(/<\/?(?:c(?:\.[^>]*)?|v(?:\s[^>]*)?|lang(?:\s[^>]*)?|ruby|rt)\s*>/gi, "");
     // Render aman hanya tag <i>, <b>, <u>, <br> dari WebVTT (0 risiko XSS)
     const tokenRe = /(<\/?(?:i|b|u)\s*>|<br\s*\/?>)/gi;
-    const parts = String(rawText || "").split(tokenRe);
+    const parts = cleaned.split(tokenRe);
     const stack = [container];
 
     for (const part of parts) {
@@ -579,7 +626,8 @@
           stack.pop();
         }
       } else {
-        stack[stack.length - 1].appendChild(document.createTextNode(part));
+        const decoded = decodeWebVttEntities(part).replace(/[\u202A-\u202E\u2066-\u2069]/g, "");
+        stack[stack.length - 1].appendChild(document.createTextNode(decoded));
       }
     }
   }
@@ -594,6 +642,7 @@
     }
 
     const cueList = parsedSubCues[desiredSubIdx] || [];
+    const activeSubMeta = activeSubtitleList[desiredSubIdx] || null;
     const nowT = videoEl.currentTime || 0;
     const active = [];
     for (let i = 0; i < cueList.length; i++) {
@@ -626,7 +675,9 @@
 
     for (const cue of active) {
       const box = document.createElement("div");
-      box.className = "subtitle-cue-box";
+      const rtl = isRtlSubtitle(activeSubMeta, cue.text);
+      box.className = rtl ? "subtitle-cue-box subtitle-cue-rtl" : "subtitle-cue-box";
+      box.dir = rtl ? "rtl" : "auto";
       appendSanitizedCueContent(box, cue.text);
 
       if (cue.isTop && subtitleOverlayTopEl) {
