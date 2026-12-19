@@ -7,9 +7,78 @@
     "rawUrl": "https://raw.githubusercontent.com/jovaavicenna3/dis-id/main/",
     "githubUrl": "https://github.com/jovaavicenna3/dis-id"
   },
-  "generatedAt": "2026-12-19T12:37:36Z",
-  "count": 11,
+  "generatedAt": "2026-12-19T12:59:58Z",
+  "count": 12,
   "clips": [
+    {
+      "id": "A Bug's Life",
+      "folder": "A Bug's Life",
+      "title": "A Bug's Life",
+      "description": "",
+      "tags": [],
+      "repo": "jovaavicenna3/dis-id-data-12",
+      "branch": "main",
+      "src": "A Bug's Life/master.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/jovaavicenna3/dis-id-data-12/main/A%20Bug%27s%20Life/master.m3u8",
+      "thumbnail": "A Bug's Life/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/jovaavicenna3/dis-id-data-12/main/A%20Bug%27s%20Life/thumb.jpg",
+      "duration": 5691.31,
+      "durationLabel": "1:34:51",
+      "segments": 1422,
+      "fileCount": 2146,
+      "sizeMB": 4750.33,
+      "createdAt": "2026-12-19T12:44:01Z",
+      "imdbId": "tt0120623",
+      "audioTracks": [
+        {
+          "id": "audio_id",
+          "lang": "id",
+          "label": "Indonesia",
+          "default": true,
+          "uri": "audio_id/index.m3u8"
+        },
+        {
+          "id": "audio_en",
+          "lang": "en",
+          "label": "English",
+          "default": false,
+          "uri": "audio_en/index.m3u8"
+        },
+        {
+          "id": "audio_ar",
+          "lang": "ar",
+          "label": "Arabic",
+          "default": false,
+          "uri": "audio_ar/index.m3u8"
+        }
+      ],
+      "subtitles": [
+        {
+          "id": "indonesia",
+          "lang": "id",
+          "label": "Indonesia",
+          "src": "A Bug's Life/subs/indonesia.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/jovaavicenna3/dis-id-data-12/main/A%20Bug%27s%20Life/subs/indonesia.vtt",
+          "default": true
+        },
+        {
+          "id": "english_cc",
+          "lang": "en",
+          "label": "English (CC)",
+          "src": "A Bug's Life/subs/english_cc.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/jovaavicenna3/dis-id-data-12/main/A%20Bug%27s%20Life/subs/english_cc.vtt",
+          "default": false
+        },
+        {
+          "id": "arabic",
+          "lang": "ar",
+          "label": "Arabic",
+          "src": "A Bug's Life/subs/arabic.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/jovaavicenna3/dis-id-data-12/main/A%20Bug%27s%20Life/subs/arabic.vtt",
+          "default": false
+        }
+      ]
+    },
     {
       "id": "Aladdin (1992)",
       "folder": "Aladdin (1992)",
