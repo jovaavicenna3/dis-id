@@ -1170,6 +1170,13 @@
         if (matched) {
           chosenIdx = matched.idx;
         }
+      } else {
+        const indo = activeAudioList.find(
+          (tr) => tr.lang === "id" || tr.lang === "ind" || tr.label.toLowerCase().startsWith("indonesia")
+        );
+        if (indo) {
+          chosenIdx = indo.idx;
+        }
       }
     }
 
