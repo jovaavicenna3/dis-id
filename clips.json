@@ -7,9 +7,63 @@
     "rawUrl": "https://raw.githubusercontent.com/jovaavicenna3/dis-id/main/",
     "githubUrl": "https://github.com/jovaavicenna3/dis-id"
   },
-  "generatedAt": "2026-12-19T06:31:24Z",
-  "count": 1,
+  "generatedAt": "2026-12-19T07:09:41Z",
+  "count": 2,
   "clips": [
+    {
+      "id": "Coco",
+      "folder": "Coco",
+      "title": "Coco",
+      "description": "",
+      "tags": [],
+      "repo": "jovaavicenna3/dis-id-data-2",
+      "branch": "main",
+      "src": "Coco/master.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/jovaavicenna3/dis-id-data-2/main/Coco/master.m3u8",
+      "thumbnail": "Coco/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/jovaavicenna3/dis-id-data-2/main/Coco/thumb.jpg",
+      "duration": 6300.0,
+      "durationLabel": "1:45:00",
+      "segments": 1575,
+      "fileCount": 2109,
+      "sizeMB": 4883.89,
+      "createdAt": "2026-12-19T06:44:09Z",
+      "imdbId": "tt2380307",
+      "audioTracks": [
+        {
+          "id": "audio_en",
+          "lang": "en",
+          "label": "English",
+          "default": true,
+          "uri": "audio_en/index.m3u8"
+        },
+        {
+          "id": "audio_id",
+          "lang": "id",
+          "label": "Indonesia",
+          "default": false,
+          "uri": "audio_id/index.m3u8"
+        }
+      ],
+      "subtitles": [
+        {
+          "id": "indonesia",
+          "lang": "id",
+          "label": "Indonesia",
+          "src": "Coco/subs/indonesia.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/jovaavicenna3/dis-id-data-2/main/Coco/subs/indonesia.vtt",
+          "default": true
+        },
+        {
+          "id": "english_cc",
+          "lang": "en",
+          "label": "English (CC)",
+          "src": "Coco/subs/english_cc.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/jovaavicenna3/dis-id-data-2/main/Coco/subs/english_cc.vtt",
+          "default": false
+        }
+      ]
+    },
     {
       "id": "Frozen",
       "folder": "Frozen",
