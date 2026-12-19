@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/jovaavicenna3/dis-id/main/",
     "githubUrl": "https://github.com/jovaavicenna3/dis-id"
   },
-  "generatedAt": "2026-12-19T12:08:51Z",
-  "count": 10,
+  "generatedAt": "2026-12-19T12:37:36Z",
+  "count": 11,
   "clips": [
     {
       "id": "Aladdin (1992)",
@@ -228,6 +228,75 @@
           "label": "Arabic",
           "src": "Beauty And The Beast (1991)/subs/arabic.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/jovaavicenna3/dis-id-data-8/main/Beauty%20And%20The%20Beast%20%281991%29/subs/arabic.vtt",
+          "default": false
+        }
+      ]
+    },
+    {
+      "id": "Cars",
+      "folder": "Cars",
+      "title": "Cars",
+      "description": "",
+      "tags": [],
+      "repo": "jovaavicenna3/dis-id-data-11",
+      "branch": "main",
+      "src": "Cars/master.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/jovaavicenna3/dis-id-data-11/main/Cars/master.m3u8",
+      "thumbnail": "Cars/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/jovaavicenna3/dis-id-data-11/main/Cars/thumb.jpg",
+      "duration": 7002.41,
+      "durationLabel": "1:56:42",
+      "segments": 1751,
+      "fileCount": 2637,
+      "sizeMB": 5713.34,
+      "createdAt": "2026-12-19T12:16:39Z",
+      "imdbId": "tt0317219",
+      "audioTracks": [
+        {
+          "id": "audio_id",
+          "lang": "id",
+          "label": "Indonesia",
+          "default": true,
+          "uri": "audio_id/index.m3u8"
+        },
+        {
+          "id": "audio_en",
+          "lang": "en",
+          "label": "English",
+          "default": false,
+          "uri": "audio_en/index.m3u8"
+        },
+        {
+          "id": "audio_ar",
+          "lang": "ar",
+          "label": "Arabic",
+          "default": false,
+          "uri": "audio_ar/index.m3u8"
+        }
+      ],
+      "subtitles": [
+        {
+          "id": "indonesia",
+          "lang": "id",
+          "label": "Indonesia",
+          "src": "Cars/subs/indonesia.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/jovaavicenna3/dis-id-data-11/main/Cars/subs/indonesia.vtt",
+          "default": true
+        },
+        {
+          "id": "english_cc",
+          "lang": "en",
+          "label": "English (CC)",
+          "src": "Cars/subs/english_cc.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/jovaavicenna3/dis-id-data-11/main/Cars/subs/english_cc.vtt",
+          "default": false
+        },
+        {
+          "id": "arabic",
+          "lang": "ar",
+          "label": "Arabic",
+          "src": "Cars/subs/arabic.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/jovaavicenna3/dis-id-data-11/main/Cars/subs/arabic.vtt",
           "default": false
         }
       ]
