@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/jovaavicenna3/dis-id/main/",
     "githubUrl": "https://github.com/jovaavicenna3/dis-id"
   },
-  "generatedAt": "2026-12-19T11:32:27Z",
-  "count": 9,
+  "generatedAt": "2026-12-19T12:08:51Z",
+  "count": 10,
   "clips": [
     {
       "id": "Aladdin (1992)",
@@ -75,6 +75,90 @@
           "label": "Arabic",
           "src": "Aladdin (1992)/subs/arabic.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/jovaavicenna3/dis-id-data-7/main/Aladdin%20%281992%29/subs/arabic.vtt",
+          "default": false
+        }
+      ]
+    },
+    {
+      "id": "Aladdin (2019)",
+      "folder": "Aladdin (2019)",
+      "title": "Aladdin (2019)",
+      "description": "",
+      "tags": [],
+      "repo": "jovaavicenna3/dis-id-data-10",
+      "branch": "main",
+      "src": "Aladdin (2019)/master.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/jovaavicenna3/dis-id-data-10/main/Aladdin%20%282019%29/master.m3u8",
+      "thumbnail": "Aladdin (2019)/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/jovaavicenna3/dis-id-data-10/main/Aladdin%20%282019%29/thumb.jpg",
+      "duration": 7676.13,
+      "durationLabel": "2:07:56",
+      "segments": 1919,
+      "fileCount": 3211,
+      "sizeMB": 5787.72,
+      "createdAt": "2026-12-19T11:43:13Z",
+      "imdbId": "tt6139732",
+      "audioTracks": [
+        {
+          "id": "audio_id",
+          "lang": "id",
+          "label": "Indonesia",
+          "default": true,
+          "uri": "audio_id/index.m3u8"
+        },
+        {
+          "id": "audio_en",
+          "lang": "en",
+          "label": "English",
+          "default": false,
+          "uri": "audio_en/index.m3u8"
+        },
+        {
+          "id": "audio_ja",
+          "lang": "ja",
+          "label": "Japanese",
+          "default": false,
+          "uri": "audio_ja/index.m3u8"
+        },
+        {
+          "id": "audio_zh",
+          "lang": "zh",
+          "label": "Mandarin",
+          "default": false,
+          "uri": "audio_zh/index.m3u8"
+        }
+      ],
+      "subtitles": [
+        {
+          "id": "indonesia_cc",
+          "lang": "id",
+          "label": "Indonesia (CC)",
+          "src": "Aladdin (2019)/subs/indonesia_cc.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/jovaavicenna3/dis-id-data-10/main/Aladdin%20%282019%29/subs/indonesia_cc.vtt",
+          "default": true
+        },
+        {
+          "id": "english_cc",
+          "lang": "en",
+          "label": "English (CC)",
+          "src": "Aladdin (2019)/subs/english_cc.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/jovaavicenna3/dis-id-data-10/main/Aladdin%20%282019%29/subs/english_cc.vtt",
+          "default": false
+        },
+        {
+          "id": "japanese",
+          "lang": "ja",
+          "label": "Japanese",
+          "src": "Aladdin (2019)/subs/japanese.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/jovaavicenna3/dis-id-data-10/main/Aladdin%20%282019%29/subs/japanese.vtt",
+          "default": false
+        },
+        {
+          "id": "chinese",
+          "lang": "zh",
+          "label": "Chinese",
+          "src": "Aladdin (2019)/subs/chinese.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/jovaavicenna3/dis-id-data-10/main/Aladdin%20%282019%29/subs/chinese.vtt",
           "default": false
         }
       ]
