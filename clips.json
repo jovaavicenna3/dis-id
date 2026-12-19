@@ -1,0 +1,113 @@
+{
+  "repo": {
+    "owner": "jovaavicenna3",
+    "name": "dis-id",
+    "branch": "main",
+    "pagesUrl": "https://jovaavicenna3.github.io/dis-id/",
+    "rawUrl": "https://raw.githubusercontent.com/jovaavicenna3/dis-id/main/",
+    "githubUrl": "https://github.com/jovaavicenna3/dis-id"
+  },
+  "generatedAt": "2026-12-19T06:31:24Z",
+  "count": 1,
+  "clips": [
+    {
+      "id": "Frozen",
+      "folder": "Frozen",
+      "title": "Frozen",
+      "description": "",
+      "tags": [],
+      "repo": "jovaavicenna3/dis-id-data-1",
+      "branch": "main",
+      "src": "Frozen/master.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/jovaavicenna3/dis-id-data-1/main/Frozen/master.m3u8",
+      "thumbnail": "Frozen/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/jovaavicenna3/dis-id-data-1/main/Frozen/thumb.jpg",
+      "duration": 6129.37,
+      "durationLabel": "1:42:09",
+      "segments": 1226,
+      "fileCount": 2520,
+      "sizeMB": 4466.8,
+      "createdAt": "2026-12-19T06:17:28Z",
+      "imdbId": "tt2294629",
+      "audioTracks": [
+        {
+          "id": "audio_en",
+          "lang": "en",
+          "label": "English",
+          "default": true,
+          "uri": "audio_en/index.m3u8"
+        },
+        {
+          "id": "audio_id",
+          "lang": "id",
+          "label": "Indonesia",
+          "default": false,
+          "uri": "audio_id/index.m3u8"
+        },
+        {
+          "id": "audio_ja",
+          "lang": "ja",
+          "label": "Japanese",
+          "default": false,
+          "uri": "audio_ja/index.m3u8"
+        },
+        {
+          "id": "audio_zh",
+          "lang": "zh",
+          "label": "Mandarin",
+          "default": false,
+          "uri": "audio_zh/index.m3u8"
+        },
+        {
+          "id": "audio_ar",
+          "lang": "ar",
+          "label": "Arabic",
+          "default": false,
+          "uri": "audio_ar/index.m3u8"
+        }
+      ],
+      "subtitles": [
+        {
+          "id": "indonesia_cc",
+          "lang": "id",
+          "label": "Indonesia (CC)",
+          "src": "Frozen/subs/indonesia_cc.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/jovaavicenna3/dis-id-data-1/main/Frozen/subs/indonesia_cc.vtt",
+          "default": true
+        },
+        {
+          "id": "english_cc",
+          "lang": "en",
+          "label": "English (CC)",
+          "src": "Frozen/subs/english_cc.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/jovaavicenna3/dis-id-data-1/main/Frozen/subs/english_cc.vtt",
+          "default": false
+        },
+        {
+          "id": "japanese",
+          "lang": "ja",
+          "label": "Japanese",
+          "src": "Frozen/subs/japanese.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/jovaavicenna3/dis-id-data-1/main/Frozen/subs/japanese.vtt",
+          "default": false
+        },
+        {
+          "id": "chinese",
+          "lang": "zh",
+          "label": "Chinese",
+          "src": "Frozen/subs/chinese.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/jovaavicenna3/dis-id-data-1/main/Frozen/subs/chinese.vtt",
+          "default": false
+        },
+        {
+          "id": "arabic",
+          "lang": "ar",
+          "label": "Arabic",
+          "src": "Frozen/subs/arabic.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/jovaavicenna3/dis-id-data-1/main/Frozen/subs/arabic.vtt",
+          "default": false
+        }
+      ]
+    }
+  ]
+}
