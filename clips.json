@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/jovaavicenna3/dis-id/main/",
     "githubUrl": "https://github.com/jovaavicenna3/dis-id"
   },
-  "generatedAt": "2026-12-20T04:24:34Z",
-  "count": 16,
+  "generatedAt": "2026-12-20T04:50:36Z",
+  "count": 17,
   "clips": [
     {
       "id": "A Bug's Life",
@@ -1055,6 +1055,98 @@
           "label": "Arabic",
           "src": "Toy Story/subs/arabic.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/jovaavicenna3/dis-id-data-16/main/Toy%20Story/subs/arabic.vtt",
+          "default": false
+        }
+      ]
+    },
+    {
+      "id": "Toy Story 2",
+      "folder": "Toy Story 2",
+      "title": "Toy Story 2",
+      "description": "",
+      "tags": [],
+      "repo": "jovaavicenna3/dis-id-data-17",
+      "branch": "main",
+      "src": "Toy Story 2/master.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/jovaavicenna3/dis-id-data-17/main/Toy%20Story%202/master.m3u8",
+      "thumbnail": "Toy Story 2/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/jovaavicenna3/dis-id-data-17/main/Toy%20Story%202/thumb.jpg",
+      "duration": 5542.32,
+      "durationLabel": "1:32:22",
+      "segments": 1109,
+      "fileCount": 2046,
+      "sizeMB": 3501.5,
+      "createdAt": "2026-12-20T04:33:07Z",
+      "imdbId": "tt0120363",
+      "audioTracks": [
+        {
+          "id": "audio_id",
+          "lang": "id",
+          "label": "Indonesia",
+          "default": true,
+          "uri": "audio_id/index.m3u8"
+        },
+        {
+          "id": "audio_en",
+          "lang": "en",
+          "label": "English",
+          "default": false,
+          "uri": "audio_en/index.m3u8"
+        },
+        {
+          "id": "audio_ja",
+          "lang": "ja",
+          "label": "Japanese",
+          "default": false,
+          "uri": "audio_ja/index.m3u8"
+        },
+        {
+          "id": "audio_ar",
+          "lang": "ar",
+          "label": "Arabic",
+          "default": false,
+          "uri": "audio_ar/index.m3u8"
+        }
+      ],
+      "subtitles": [
+        {
+          "id": "indonesia",
+          "lang": "id",
+          "label": "Indonesia",
+          "src": "Toy Story 2/subs/indonesia.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/jovaavicenna3/dis-id-data-17/main/Toy%20Story%202/subs/indonesia.vtt",
+          "default": true
+        },
+        {
+          "id": "english_cc",
+          "lang": "en",
+          "label": "English (CC)",
+          "src": "Toy Story 2/subs/english_cc.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/jovaavicenna3/dis-id-data-17/main/Toy%20Story%202/subs/english_cc.vtt",
+          "default": false
+        },
+        {
+          "id": "english_cc_2",
+          "lang": "en",
+          "label": "English (CC) #2",
+          "src": "Toy Story 2/subs/english_cc_2.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/jovaavicenna3/dis-id-data-17/main/Toy%20Story%202/subs/english_cc_2.vtt",
+          "default": false
+        },
+        {
+          "id": "japanese",
+          "lang": "ja",
+          "label": "Japanese",
+          "src": "Toy Story 2/subs/japanese.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/jovaavicenna3/dis-id-data-17/main/Toy%20Story%202/subs/japanese.vtt",
+          "default": false
+        },
+        {
+          "id": "arabic",
+          "lang": "ar",
+          "label": "Arabic",
+          "src": "Toy Story 2/subs/arabic.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/jovaavicenna3/dis-id-data-17/main/Toy%20Story%202/subs/arabic.vtt",
           "default": false
         }
       ]
